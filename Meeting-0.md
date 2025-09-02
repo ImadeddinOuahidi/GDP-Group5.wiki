@@ -34,4 +34,4 @@ Non-functional: Data privacy, user-friendly interface.
 In the next meeting we will show the client how we will organize the cross-platform app interactions and what are the functions includes. Additionally, we will share findings on the AI models that we may use.
 
 ## Next meeting:
-September 8, 2025
+September 5, 2025
