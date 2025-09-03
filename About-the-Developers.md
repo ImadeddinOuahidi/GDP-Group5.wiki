@@ -9,6 +9,6 @@ link to Github page: https://github.com/anjireddy-github<br />
 Areas of interest: WEB and full-stack development, and GEN-AI <br />
 
 ### Github username: lohithavodnala-github
-link to Github page: https://github.com/lohithavodnala?tab=repositories <br />
+link to Github page: https://github.com/lohithavodnala <br />
 Areas of interest  : AI&ML, Web and mobile application development <br />
 
