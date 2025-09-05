@@ -10,5 +10,5 @@ The system must have the following functionalities:
 * Different patient reporting formats (text, voice, or images).
 * Automated deduplication of duplicate reports.
 * AI-based severity detection (Critical, High, Medium, Low).
-* Security with encryption of data for user privacy.
+* Security with encryption of data for user privacy.<br>
 [Requirement enginering](https://nwmissouri-my.sharepoint.com/:w:/g/personal/s581675_nwmissouri_edu/Ea2WMsKlomJIuG4I8hnvX4QBMoQBn4nm3ufo4kphMdro1A?e=yXQfDY)
