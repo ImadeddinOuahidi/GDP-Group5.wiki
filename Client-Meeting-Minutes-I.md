@@ -18,20 +18,20 @@ September 03, 2025
 
 ## Questions Asked & Answers
 
-* **Q (Anji):** Can we use wiki pages for documentation, or just comments?
+* **Q (Anji):** Can we use wiki pages for documentation, or just comments?<br />
   **A (Dr. Chai):** Yes, you may use wiki pages. Comments don’t count as wiki pages, so make sure project-related documentation is placed in the wiki.
 
-* **Q (Lohitha):** Who is responsible if there’s a mistake in the system engineering section?
+* **Q (Lohitha):** Who is responsible if there’s a mistake in the system engineering section?<br />
   **A (Dr. Chai):** The group shares responsibility, but each member must take ownership of their assigned part. The project manager oversees grouping and organization.
 
-* **Q (Dr. Chai):** Who designed the test documentation?
+* **Q (Dr. Chai):** Who designed the test documentation?<br />
   **A (Imadeddin):** I created the layout and some answers; others edited answers.
 
-* **Q (Dr. Chai):** Why is there only two citation in the text?
-  **A (Imadeddin):** I added the first one, but others were divided among members.
+* **Q (Dr. Chai):** Why is there only two citation in the text?<br />
+  **A (Imadeddin):** I added the first one, but others were divided among members.<br />
   **A (Dr. Chai):** As team leads, everyone is responsible for ensuring full and consistent references.
 
-* **Q (Dr. Chai):** Do you understand the importance of requirements documentation?
+* **Q (Dr. Chai):** Do you understand the importance of requirements documentation?<br />
   **A (Group):** Yes, we will expand functional and non-functional requirements and detail technology choices.
 
 ---
