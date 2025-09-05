@@ -1,14 +1,10 @@
 ## Date: 
 September 03, 2025
-## Group: 
-5
-
+## Duration: 
+15 minutes
 ## Attendance
-
-* All group members were present.
-* Client/Instructor also attended.
-
----
+**Team Members:** Imadeddin Ouahidi, Anji Reddy, Lohitha Vodnala <br />
+**Client:** Dr. Mark Chai
 
 ## Meeting Agenda
 
@@ -22,20 +18,20 @@ September 03, 2025
 
 ## Questions Asked & Answers
 
-* **Q (Group Member):** Can we use wiki pages for documentation, or just comments?
-  **A (Client/Instructor):** Yes, you may use wiki pages. Comments don’t count as wiki pages, so make sure project-related documentation is placed in the wiki.
+* **Q (Anji):** Can we use wiki pages for documentation, or just comments?
+  **A (Dr. Chai):** Yes, you may use wiki pages. Comments don’t count as wiki pages, so make sure project-related documentation is placed in the wiki.
 
-* **Q (Group Member):** Who is responsible if there’s a mistake in the system engineering section?
-  **A (Client/Instructor):** The group shares responsibility, but each member must take ownership of their assigned part. The project manager oversees grouping and organization.
+* **Q (Lohitha):** Who is responsible if there’s a mistake in the system engineering section?
+  **A (Dr. Chai):** The group shares responsibility, but each member must take ownership of their assigned part. The project manager oversees grouping and organization.
 
-* **Q (Instructor):** Who designed the test documentation?
-  **A (Group Member):** One member created the layout; others edited answers.
+* **Q (Dr. Chai):** Who designed the test documentation?
+  **A (Imadeddin):** I created the layout and some answers; others edited answers.
 
-* **Q (Instructor):** Why is there only one citation in the text?
-  **A (Group Member):** I added the first one, but others were divided among members.
-  **A (Instructor):** As team leads, everyone is responsible for ensuring full and consistent references.
+* **Q (Dr. Chai):** Why is there only two citation in the text?
+  **A (Imadeddin):** I added the first one, but others were divided among members.
+  **A (Dr. Chai):** As team leads, everyone is responsible for ensuring full and consistent references.
 
-* **Q (Instructor):** Do you understand the importance of requirements documentation?
+* **Q (Dr. Chai):** Do you understand the importance of requirements documentation?
   **A (Group):** Yes, we will expand functional and non-functional requirements and detail technology choices.
 
 ---
@@ -46,10 +42,7 @@ September 03, 2025
 * Expand **functional and non-functional requirements** with more detail.
 * Document **technology choices** clearly.
 * Consider creating a **demo or prototype** to make requirements easier to understand (if time allows).
-* Continue to use the wiki for **centralized documentation** instead of only relying on comments.
-
----
+* Continue to use the wiki for **documentation** instead of only relying on comments.
 
 ## Next Meeting
-* Purpose: Review updated documentation (requirements, citations, demo progress if applicable).
- 
+September 12, 2025
