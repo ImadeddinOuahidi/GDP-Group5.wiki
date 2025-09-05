@@ -7,4 +7,5 @@ SafeMed is a cross-platform application that allows patients to report medicatio
 ## Sections  
 - [Meeting 0](./Meeting-0)  
 - [About the Developers](./About-the-developers)  
+- [Client Meeting Minutes I](./Client-Meeting-Minutes-I)
 
