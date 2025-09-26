@@ -5,13 +5,12 @@ The system SHALL:
 4. The system SHALL allow healthcare staff to view ADR reports through a secure login.
 5. The system SHALL identify duplicate ADR reports for review.
 6. The system SHALL mark reports with the severity.
-7. The system SHALL provide a secure method for uploading supporting documents or images.
+7. The system SHALL provide a secure method for uploading text reports, images, or voice recordings.
 8. The system SHALL restrict unauthorized access to patient reports.
 9. The system SHALL track the date and time of each report submission.
 10. The system SHALL NOT store user passwords in plain text in the database.
 11. The system SHALL provide role-based access (patients, doctors, administrators)
 12. The system SHALL provide error messages when validation fails
-13. The system SHALL allow doctors to update the status of a report
 
 
 The system SHOULD:<br>
