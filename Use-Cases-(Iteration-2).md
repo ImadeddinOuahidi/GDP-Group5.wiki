@@ -13,6 +13,8 @@
 **Outputs:**  
 - Confirmation message to the patient.  
 
+![uc1](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase1.png)
+
 ---
 
 ## Use Case 2: Submit a Side Effect Report via Voice
@@ -30,6 +32,8 @@
 **Outputs:**  
 - Confirmation message to the patient.  
 - If the audio is unclear, the system prompts the patient to re-record.  
+
+![uc2](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase2.png)
 
 ---
 
@@ -49,6 +53,8 @@
 - Confirmation message to the patient.  
 - If the image format/quality is invalid, the system prompts the patient to re-upload.  
 
+![uc3](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase3.png)
+
 ---
 
 ## Use Case 4: Review ADR Reports
@@ -67,6 +73,8 @@
 - Reports displayed to staff for review.  
 - Staff can take further action (confirm duplicates, prioritize urgent cases).  
 
+![uc4](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase4.png)
+
 ---
 
 ## Use Case 5: Validate Submitted Report
@@ -84,6 +92,8 @@
 - Error message if incomplete.  
 - Continue processing if valid.  
 
+![uc5](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase5.png)
+
 ---
 
 ## Use Case 6: Securely Store ADR Reports
@@ -99,6 +109,8 @@
 
 **Outputs:**  
 - Report stored with unique ID and timestamp.  
+
+![uc6](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase6.png)
 
 ---
 
@@ -116,6 +128,8 @@
 **Outputs:**  
 - Access granted to dashboard or access denied with error if invalid.  
 
+![uc7](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase7.png)
+
 ---
 
 ## Use Case 8: Identify Duplicate Reports
@@ -132,6 +146,8 @@
 **Outputs:**  
 - Duplicates for staff review.  
 
+![uc8](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase8.png)
+
 ---
 
 ## Use Case 9: Mark Report Severity
@@ -147,6 +163,8 @@
 
 **Outputs:**  
 - Severity stored with report.  
+
+![uc9](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase9.png)
 
 ---
 
@@ -165,6 +183,8 @@
 - Confirmation of secure upload.  
 - Error if format or size are invalid.  
 
+![uc10](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase10.png)
+
 ---
 
 ## Use Case 11: Role-Based Access
@@ -180,6 +200,8 @@
 **Outputs:**  
 - Patient: Submit and view own reports.  
 - Doctor: Review reports.
+
+![uc11](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase11.png)
 
 ---
 
@@ -197,3 +219,5 @@
 **Outputs:**  
 - Error message shown.  
 - User prompted to fix input.
+
+![uc12](https://github.com/ImadeddinOuahidi/GDP-Group5/blob/main/docs/usecase-diagrams/usecase12.png)
