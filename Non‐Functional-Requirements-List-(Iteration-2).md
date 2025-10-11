@@ -36,7 +36,7 @@
 * Follow **WCAG 2.1 Level AA** accessibility standards.
 
 
-### **5. Privacy**
+## **5. Privacy**
 
 * Collect only **necessary personal data** required for functionality (data minimization).
 * Define a **data-retention policy**:
