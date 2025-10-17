@@ -13,19 +13,19 @@ SafeMed is a cross-platform application that allows patients to report medicatio
 - [Data Management Plan (Iteration-1)](./Data-Management-Plan-(Iteration-1))
 
 - Functional Requirements List:
-> * [Functional Requirements List (Iteration 1)](./Functional-Requirements-List-(Iteration-1))
-> * [Functional Requirements List (Iteration 2)](./Functional-Requirements-List-(Iteration-2))
+  - [Functional Requirements List (Iteration 1)](./Functional-Requirements-List-(Iteration-1))
+  - [Functional Requirements List (Iteration 2)](./Functional-Requirements-List-(Iteration-2))
 
 - Non‐Functional Requirements List:
-> * [Non‐Functional Requirements List (Iteration 1)](./Non‐Functional-Requirements-List-(Iteration-1))
-> * [Non‐Functional Requirements List (Iteration 2)](./Non‐Functional-Requirements-List-(Iteration-2))
+  - [Non‐Functional Requirements List (Iteration 1)](./Non‐Functional-Requirements-List-(Iteration-1))
+  - [Non‐Functional Requirements List (Iteration 2)](./Non‐Functional-Requirements-List-(Iteration-2))
 
 - Use Cases:
-> * [Use Cases (Iteration 1)](./Use-Cases-(Iteration-1))
-> * [Use Cases (Iteration 2)](./Use-Cases-(Iteration-2))
+  - [Use Cases (Iteration 1)](./Use-Cases-(Iteration-1))
+  - [Use Cases (Iteration 2)](./Use-Cases-(Iteration-2))
 
 - Client Meeting Minutes:
-> * [Meeting 0](./Meeting-0)
-> * [Client Meeting Minutes I](./Client-Meeting-Minutes-I)
-> * [Client Meeting Minutes II](./Client-Meeting-Minutes-II)
+  - [Meeting 0](./Meeting-0)
+  - [Client Meeting Minutes I](./Client-Meeting-Minutes-I)
+  - [Client Meeting Minutes II](./Client-Meeting-Minutes-II)
 
