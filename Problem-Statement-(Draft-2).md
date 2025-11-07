@@ -1,0 +1,9 @@
+At present, the client's process of collecting and processing adverse drug reaction (ADR) reports is time consuming and inefficient. Patients can report side effects through multiple methods like paper forms, phone calls, or emails, but reports often come in different formats and sometimes miss important details. This demands that staff spend more time on verification, correction, or even disposal of reports before they can be used. <br>
+
+Furthermore, these different methods of reporting can compromise the patient’s privacy. For example, some patients may choose to send photos or personal documents as evidence of their reaction. However, since these files are shared through email or stored on unsecured systems, patients may lose control over sensitive information they would prefer to keep private. This lack of protection increases the risk of exposing personal health details to the wrong people, which can reduce trust in the reporting process. <br>
+
+Another problem is that staff often receive a lot of reports about the same event, but there is no good system to identify and combine duplicates. Staff must do this work manually, which takes a lot of time and can lead to mistakes. <br>
+
+There is also no clear or consistent way to decide which reports are urgent. This means serious cases may be delayed while staff go through many minor cases. In addition, reports are stored in separate systems that do not connect well. This makes it hard to track trends or analyze data.<br>
+
+These problems affect everyone involved. Patients find it hard to share their health problems, staff waste time on extra administrative work, and managers do not get clear and reliable data. In the end, serious safety issues may be noticed too late, which puts patients at risk and this is where SafeMed comes to solve all these problems.
