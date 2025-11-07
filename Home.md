@@ -7,11 +7,16 @@ SafeMed is a cross-platform application that allows patients to report medicatio
 ## Sections  
 - [About the Developers](./About-the-developers)  
 - [Project Charter](./Project-Charter)
-- [Problem Statement (Draft 1)](./Problem-Statement-(Draft-1))
-- [Proposed Prototypes](./Proposed-Prototypes)
 - [Investigation: Requirements Engineering](./Investigation:-Requirements-Engineering)
 - [Seed Data](./Seed-Data)
+
+- Problem Statement:
+  - [Problem Statement (Draft 1)](./Problem-Statement-(Draft-1))
+  - [Problem Statement (Draft 2)](./Problem-Statement-(Draft-2))
  
+- Proposed Prototypes:
+  - [Proposed Prototypes](./Proposed-Prototypes)
+  - [Proposed Prototypes Iteration 2](./Proposed-Prototypes-Iteration-2)
 - Data Management Plan:
   - [Data Management Plan (Iteration-1)](./Data-Management-Plan-(Iteration-1))
   - [Data Management Plan (Iteration-2)](./Data-Management-Plan-(Iteration-2))
@@ -23,6 +28,7 @@ SafeMed is a cross-platform application that allows patients to report medicatio
 - Non‐Functional Requirements List:
   - [Non‐Functional Requirements List (Iteration 1)](./Non‐Functional-Requirements-List-(Iteration-1))
   - [Non‐Functional Requirements List (Iteration 2)](./Non‐Functional-Requirements-List-(Iteration-2))
+  - [Non‐Functional Requirements List (Iteration 3)](./Non‐Functional-Requirements-List-(Iteration-3))
 
 - Use Cases:
   - [Use Cases (Iteration 1)](./Use-Cases-(Iteration-1))
