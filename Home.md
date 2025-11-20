@@ -26,7 +26,7 @@ SafeMed is a cross-platform application that allows patients to report medicatio
   - [Functional Requirements List (Iteration 1)](./Functional-Requirements-List-(Iteration-1))
   - [Functional Requirements List (Iteration 2)](./Functional-Requirements-List-(Iteration-2))
   - [Functional Requirements List (Iteration 3)](./Functional-Requirements-List-(Iteration-3))
-  - [Functional Requirements List - Final - Group 5](./Functional-Requirements-List---Final---Group-5)
+  - [[Functional Requirements List - Final - Group 5]]
 
 - Non‐Functional Requirements List:
   - [Non‐Functional Requirements List (Iteration 1)](./Non‐Functional-Requirements-List-(Iteration-1))
