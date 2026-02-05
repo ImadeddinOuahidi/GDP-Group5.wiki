@@ -1,7 +1,3 @@
-## SafeMed
-
----
-
 ## Previous Iteration Review
 
 - **What tasks from the previous iteration plan did not get completed:**  
