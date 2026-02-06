@@ -1,7 +1,7 @@
 ## Meeting Minutes – Client Meeting 2
 
 **Date:**  
-January 26, 2026  
+February 06, 2026  
 
 **Duration:**  
 15 minutes  
