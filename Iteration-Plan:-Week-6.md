@@ -30,4 +30,4 @@ We had to delay them because we were working on the research paper.
 ## Plan for Verification of Completion
 - Mobile UI walkthrough  
 - Mobile login test  
-- AI benchmark results  
+- AI results  
