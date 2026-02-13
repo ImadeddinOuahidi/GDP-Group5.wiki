@@ -49,3 +49,4 @@ SafeMed is a cross-platform application that allows patients to report medicatio
   - [Iteration Plan: Week 3](./Iteration-Plan:-Week-3)
   - [Iteration Plan: Week 4](./Iteration-Plan:-Week-4)
   - [Iteration Plan: Week 5](./Iteration-Plan:-Week-5)
+  - [Iteration Plan: Week 6](./Iteration-Plan:-Week-6)
