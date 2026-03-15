@@ -44,6 +44,7 @@ SafeMed is a cross-platform application that allows patients to report medicatio
   - [Client Meeting Minutes I GDP2](./Client-Meeting-Minutes-I-GDP2)
   - [Client Meeting Minutes II GDP2](./Client-Meeting-Minutes-II-GDP2)
   - [Client Meeting Minutes III GDP2](./Client-Meeting-Minutes-III-GDP2)
+  - [Client Meeting Minutes IV GDP2](./Client-Meeting-Minutes-IV-GDP2)
 - Iteration Plans
   - [Iteration Plan: Week 2](./Iteration-Plan:-Week-2)
   - [Iteration Plan: Week 3](./Iteration-Plan:-Week-3)
