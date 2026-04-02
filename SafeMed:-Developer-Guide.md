@@ -232,15 +232,15 @@ Open `.env` in your editor. The file looks like this:
 ```env
 NODE_ENV=development
 
-MONGO_ROOT_USER=admin
-MONGO_ROOT_PASSWORD=admin123
-MONGO_DB_NAME=adr_system
+MONGO_ROOT_USER=
+MONGO_ROOT_PASSWORD=
+MONGO_DB_NAME=
 
-RABBITMQ_USER=adr_user
-RABBITMQ_PASS=adr_pass123
+RABBITMQ_USER=
+RABBITMQ_PASS=
 
-MINIO_ROOT_USER=minioadmin
-MINIO_ROOT_PASSWORD=minioadmin123
+MINIO_ROOT_USER=
+MINIO_ROOT_PASSWORD=
 
 JWT_SECRET=your-super-secret-jwt-key-change-in-production
 JWT_EXPIRES_IN=7d
