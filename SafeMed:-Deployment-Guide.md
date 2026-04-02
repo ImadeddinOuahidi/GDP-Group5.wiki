@@ -177,7 +177,7 @@ This is the simplest and most reliable method. Docker handles all service depend
 ### Step 1 — Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ImadeddinOuahidi/GDP-Group5.git
 cd GDP-Group5/final_submission/demo
 ```
 
@@ -261,7 +261,7 @@ Ensure MongoDB, RabbitMQ, and MinIO are installed and running locally before pro
 ### Step 1 — Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ImadeddinOuahidi/GDP-Group5.git 
 cd GDP-Group5/final_submission/demo
 ```
 
