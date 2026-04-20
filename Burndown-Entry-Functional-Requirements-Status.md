@@ -1,30 +1,30 @@
 # Burndown Entry: Functional Requirements Status
 
-Date: April 10, 2026
+Date: April 15, 2026
 
 ## Summary
 
 | Category | Count |
 | --- | ---: |
 | Completed (Completely tested and working) | 0 |
-| Completed (Has tests but needs more tests or fixes) | 11 |
+| Completed (Has tests but needs more tests or fixes) | 15 |
 | Completed (Untestable in current workspace/integration setup) | 2 |
-| Completed (Untested) | 3 |
-| Uncompleted | 5 |
+| Completed (Untested) | 0 |
+| Uncompleted | 4 |
 
 ## Current Burndown Notes
 
-- Remaining uncompleted final functional requirements: `5`
+- Remaining uncompleted final functional requirements: `4`
 - Current automated coverage added in the demo project:
-  - Backend: `37` passing unit tests and `1` skipped integration test
-  - Frontend: `23` passing Jest tests
+  - Backend: `41` passing unit tests and `1` skipped integration test
+  - Frontend: `28` passing Jest tests
   - Mobile: `13` passing Jest tests
 - Newly covered functional areas in this pass:
-  - patient report submission service paths
-  - staff login and profile access service paths
-  - secure upload validation and upload request behavior
-  - unauthorized access and role-based access middleware
-  - summary-statistics and report-status service paths
+  - report submission timestamp defaults and status-history initialization
+  - password hashing and schema-level password field protection
+  - staff dashboard filtering by severity, date range, and drug name
+  - dashboard trend and summary chart rendering
+  - patient report-status timeline and doctor-review visibility
 - Main remaining risk areas:
   - end-to-end infrastructure-dependent features such as the full AI pipeline and urgent notifications
   - full multilingual coverage across every screen
